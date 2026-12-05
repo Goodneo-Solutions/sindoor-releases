@@ -1,5 +1,12 @@
 # sIndoor SDK
 
+## 0.1.2
+
+- Flutter: `sindoor` 0.2.20 and `sindoor_map` 0.1.2 are built and tested on Flutter 3.50.2 (Dart 3.14.2) and require
+  it. Dart's network connections on that version (the Open Platform client on Android, iOS and desktop) use the
+  post-quantum hybrid key exchange X25519MLKEM768 where the server offers it.
+- The other packages (web, React, editor, iOS and macOS, Android, React Native) are unchanged apart from the version.
+
 ## 0.1.1
 
 - The engine of sIndoor 0.2.11: routes on the device keep the rules of zones for their movement profile (closed, no

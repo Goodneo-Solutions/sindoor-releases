@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SindoorFFI",
-            url: "https://github.com/Goodneo-Solutions/sindoor-releases/releases/download/0.1.1/SindoorFFI.xcframework.zip",
-            checksum: "9179981674c873cfcff5cf6426dbc20a9c6d31cf08380b8e5c7384a15df0fc82"
+            url: "https://github.com/Goodneo-Solutions/sindoor-releases/releases/download/0.1.2/SindoorFFI.xcframework.zip",
+            checksum: "3a8e8c08c84510d014159b90d4bb32ce8de441db80a188c780eb0a8b961fa212"
         ),
         .target(
             name: "SIndoor",

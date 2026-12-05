@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute",
+    "module": "sindoor",
+    "version": "0.1.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-common",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sindoor-0.1.2.aar",
+          "url": "sindoor-0.1.2.aar",
+          "size": 3594227,
+          "sha512": "b2a5100ce9f645e7decc61d982225cb5ff39875c5faa7b5ff4f8559b14db01af89fc648c71bf8bf451934bee10b4688270ae8de5927a54236cdabd748902dcce",
+          "sha256": "08011337f6a33a6afb05184eba76b4c00716c6c8a47d176f5a6b96021f749b99",
+          "sha1": "cec4e14c61770d77eefed26302f0675be1b31367",
+          "md5": "13c4afcfd3a0b21b2e1e7f20fa33b79e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-common",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sindoor-0.1.2.aar",
+          "url": "sindoor-0.1.2.aar",
+          "size": 3594227,
+          "sha512": "b2a5100ce9f645e7decc61d982225cb5ff39875c5faa7b5ff4f8559b14db01af89fc648c71bf8bf451934bee10b4688270ae8de5927a54236cdabd748902dcce",
+          "sha256": "08011337f6a33a6afb05184eba76b4c00716c6c8a47d176f5a6b96021f749b99",
+          "sha1": "cec4e14c61770d77eefed26302f0675be1b31367",
+          "md5": "13c4afcfd3a0b21b2e1e7f20fa33b79e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sindoor-0.1.2-sources.jar",
+          "url": "sindoor-0.1.2-sources.jar",
+          "size": 18907,
+          "sha512": "a4abd7e0e5f32e4e4723e9230e8b095f175a18869d99c8dfd79fd618fd49d401f78a92068d9d84d8a3c7dd5d393d7a28130fea6090971c924f90465f22d5a34e",
+          "sha256": "a11c46862764dbdb516979ed143fb9c043ea550a56076100c5d899cac82d6690",
+          "sha1": "9f24f3adcaa3f8aa22c568c7239c092299619963",
+          "md5": "00d67bc0d7664b2af92ec702a8c6c654"
+        }
+      ]
+    }
+  ]
+}
